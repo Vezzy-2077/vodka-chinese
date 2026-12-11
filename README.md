@@ -4,7 +4,11 @@ VODKA（GTA6 的 PC 端启动器 / 性能层）**非官方简体中文版**。�
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载 `VODKA中文版-v0.5.5-cn.zip`（约 133 MB），解压到任意目录，双击 `启动 VODKA.cmd` 或 `vodka-launcher.exe`。
+到 [Releases](../../releases/latest) 下载 `VODKA-zh-v0.5.5-cn.zip`（133.5 MB，解压后约 294 MB），解压到任意目录，双击 `启动 VODKA.cmd` 或 `vodka-launcher.exe`。
+
+- 直链：[Releases → v0.5.5-cn → VODKA-zh-v0.5.5-cn.zip](../../releases/download/v0.5.5-cn/VODKA-zh-v0.5.5-cn.zip)
+- 国内加速（第三方镜像，非本项目运营）：`https://ghfast.top/https://github.com/` + 上面直链的地址
+- 校验：SHA-256 `4C3C123FE75241CD15516D22013584B0D95C8046F34E36B789DC8C1A034158E2`
 
 首次打开后在「开始游戏 → 游戏与路径」里把游戏目录指向你自己的 GTA6 目录即可。
 
